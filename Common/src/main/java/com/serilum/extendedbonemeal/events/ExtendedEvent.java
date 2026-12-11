@@ -1,6 +1,6 @@
 package com.serilum.extendedbonemeal.events;
 
-import com.natamus.collective.functions.CropFunctions;
+import com.serilum.collective.functions.CropFunctions;
 import com.serilum.extendedbonemeal.util.Util;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.InteractionHand;

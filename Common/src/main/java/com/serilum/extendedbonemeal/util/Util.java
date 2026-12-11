@@ -1,8 +1,8 @@
 package com.serilum.extendedbonemeal.util;
 
-import com.natamus.collective.config.DuskConfigModToggles;
-import com.natamus.collective.functions.CropFunctions;
-import com.natamus.collective.services.Services;
+import com.serilum.collective.config.DuskConfigModToggles;
+import com.serilum.collective.functions.CropFunctions;
+import com.serilum.collective.services.Services;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;

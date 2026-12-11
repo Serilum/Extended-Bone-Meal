@@ -1,7 +1,7 @@
 package com.serilum.extendedbonemeal;
 
 
-import com.natamus.collective.globalcallbacks.GlobalCropCallback;
+import com.serilum.collective.globalcallbacks.GlobalCropCallback;
 import com.serilum.extendedbonemeal.events.ExtendedEvent;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.entity.player.Player;
